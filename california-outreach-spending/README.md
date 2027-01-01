@@ -1,5 +1,7 @@
 # 🏛️ California Outreach Spending
 
+*Completed October 2026*
+
 ## Objective
 In this project, I aimed to understand how California state agencies spent on demographic-targeted outreach campaigns from 2021 to 2023:
 1. Which communities and media channels received the most and least investment over time?
@@ -31,7 +33,3 @@ In this project, I aimed to understand how California state agencies spent on de
 
 ## Results
 Outreach spending was driven by Covid-19 campaigns and concentrated in a few players. It rose from $23.2M in 2021 to $200.5M in 2022, then fell to $51.0M in 2023 as Covid-19 campaigns ended. The General public and the Internet were the fastest-growing community and media type, while two suppliers (Runyon Saltzman Inc. and the CA Travel & Tourism Commission) received about 71% of all spending, and the top 5 departments accounted for about 92%.
-
-<br>
-
-*Completed October 2026*
