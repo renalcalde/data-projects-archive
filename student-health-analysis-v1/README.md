@@ -1,6 +1,6 @@
 # 🎓 Student Health Dashboard
 
-*Completed December 2026*
+*Completed May 2026*
 
 ## Objective
 I explored the College Student Health Behavior Dataset to see how lifestyle and psychological factors (stress, sleep, physical activity, academic pressure) differ among students classified as fit, at-risk, and unhealthy.
