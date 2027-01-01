@@ -1,5 +1,7 @@
 # 🛒 Sales Performance Channel
 
+*Completed September 2026*
+
 ## Objective
 I compared retail and warehouse revenue from a liquor distributor dataset to see how the two channels differ and how revenue changed over time.
 
